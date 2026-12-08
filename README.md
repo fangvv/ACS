@@ -149,7 +149,8 @@ If you find ACS useful or relevant to your project and research, please kindly c
   volume={31},
   number={5},
   pages={828--843},
-  year={2023}
+  year={2023},
+  doi={10.55730/1300-0632.4020}
 }
 ```
 
